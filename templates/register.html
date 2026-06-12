@@ -1,0 +1,28 @@
+{% extends 'index.html' %}
+{% block content %}
+
+<div class="register_form">
+
+  <h3 class="heading">This is signup page</h3>
+
+  <form action="{% url 'register' %}" method="POST">
+    {% csrf_token %}
+  <label for="">Username</label>
+  <input type="text" name="username">
+
+  <label for="">email address</label>
+  <input type="email" name="email">
+
+  <label for="">Password</label>
+  <input type="password" name="pass">
+
+  <label for="">Confirm password</label>
+  <input type="password" name="cpass">
+
+  <button type="submit">Sign up</button>
+
+</form>
+
+</div>
+
+{% endblock %}
