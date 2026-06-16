@@ -1,6 +1,25 @@
 {% extends 'index.html' %}
 {% block content %}
 
-<h3>This is Login page</h3>
+
+
+<div class="register_form">
+
+  <h3>This is Login page</h3>
+
+  <form action="" method="POST" >
+    {% csrf_token %}
+  <div>
+    <label for="">Username</label>
+    <input type="text" name="username">
+  </div>
+  <div>
+    <label for="">password</label>
+    <input type="password" name="pass">
+  </div>  
+  <button type="submit">Login</button>
+</form>
+
+</div>
 
 {% endblock %}
