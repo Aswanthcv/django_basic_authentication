@@ -5,6 +5,14 @@
 
   <h3 class="heading">This is signup page</h3>
 
+  {% if messages %}
+  {% for message in messages %}
+
+  <h1>{{message}}</h1>
+  
+  {% endfor %}
+  {% endif %}
+
   <form action="{% url 'register' %}" method="POST">
     {% csrf_token %}
   <label for="">Username</label>

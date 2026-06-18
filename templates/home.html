@@ -1,6 +1,17 @@
 {% extends 'index.html' %}
 {% block content %}
 
+{% if user.is_authenticated %}
+
+  Hai {{user.username}}
+  <a href="{% url 'login' %}">Logout</a>
+
+{% else %}
+
+  please Login
+  <a href="{% url 'login' %}">Login</a>
+
+{% endif %}  
 <h2>THIS IS HOME PAGE</h2>
 
 {% endblock %}
